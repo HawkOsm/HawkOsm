@@ -10,13 +10,6 @@
 
 ## Projects
 
-- **[Savaşan İHA — kamikaze mission](https://github.com/HawkOsm/Savasan-IHA-Kamikaze)** — guidance and mission software for an autonomous dive onto a QR target, on ArduPilot and a Jetson. TEKNOFEST 2026 finalist team.
-- **[RSVP Reader](https://github.com/HawkOsm/rsvp-reader)** — speed reader released for web, Linux, Windows, macOS and Android from one TypeScript codebase.
-- **[BlackBox](https://github.com/HawkOsm/BlackBox)** — a Linux desktop flight recorder in Rust.
-- **[Clevo Linux Fixes](https://github.com/HawkOsm/clevo-linux-fixes)** — field guides for running Linux on Clevo/Tongfang laptops (Monster, TUXEDO, XMG), each fix diagnosed on real hardware.
-
-### Work in team and organization repositories
-
 - **[SkySat](https://github.com/deensza/skysat-mlops)** — MLOps around a LoRA-tuned small LLM: queue, GPU training, quality gate, MLflow, serving, drift detection and automatic retraining. Team of two.
 - **[Senior Project Management Platform](https://github.com/SE3318-Spring-2025-2026/senior-app-1/pulls?q=is%3Apr+author%3AHawkOsm)** — Node.js, React and PostgreSQL team project; I captained one of its two scrum teams. 28 pull requests, 27 merged.
 - **[GDG on Campus Yaşar — core](https://github.com/GDG-Yasar-Software-Team/core/pulls?q=is%3Apr+author%3AHawkOsm)** — the club's Python monorepo; fixed the mail tool's scheduler so one failed send no longer stops a campaign's later sends.
