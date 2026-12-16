@@ -11,7 +11,7 @@
 ## Projects
 
 - **[SkySat](https://github.com/deensza/skysat-mlops)** — MLOps around a LoRA-tuned small LLM: queue, GPU training, quality gate, MLflow, serving, drift detection and automatic retraining. Team of two.
-- **[Senior Project Management Platform](https://github.com/SE3318-Spring-2025-2026/senior-app-1)** — Node.js, React and PostgreSQL team project; I captained one of its two scrum teams. 28 pull requests, 27 merged.
+- **[Senior Project Management Platform](https://github.com/SE3318-Spring-2025-2026/senior-app-1)** — Node.js, React and PostgreSQL team project; I captained one of its two scrum teams.
 - **[GDG on Campus Yaşar — core](https://github.com/GDG-Yasar-Software-Team/core)** — monorepo for the club's software projects; I work on it as part of the software team.
 - **[SE2226 Testing Project](https://github.com/SE2226-YU-Spring/TestingProject)** — test lead in a team of five: Playwright and JUnit black-box tests for a live food-ordering site, reported to ISO/IEC/IEEE 29119-3.
 
