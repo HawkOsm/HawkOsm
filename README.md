@@ -5,7 +5,6 @@
 
 <!-- Quick contact & portfolio links -->
 - 🌐 Portfolio: [osmansahinguler.vercel.app](https://osmansahinguler.vercel.app)
-- 📄 CV: [Turkish CV](./Osman_Sahin_Guler_CV.pdf) / [English CV](./Osman_Sahin_Guler_CV_Ing.pdf)
 
 ---
 
