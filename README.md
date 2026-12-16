@@ -4,7 +4,7 @@
 **Software Engineering student at Yaşar University — Backend & MLOps**
 
 <!-- Quick contact & portfolio links -->
-- 🌐 Portfolio: [osmansahinguler.com](https://osmansahinguler.com)
+- 🌐 Portfolio: [osmansahinguler.vercel.app](https://osmansahinguler.vercel.app)
 - 📄 CV: [Turkish CV](./Osman_Sahin_Guler_CV.pdf) / [English CV](./Osman_Sahin_Guler_CV_Ing.pdf)
 
 ---
@@ -52,4 +52,4 @@
 
 Looking for a 2027 internship in İzmir or remote.
 
-📫 **Reach out via [osmansahinguler.com/contact](https://osmansahinguler.com/contact)**
+📫 **Reach out via [osmansahinguler.vercel.app/contact](https://osmansahinguler.vercel.app/contact)**
